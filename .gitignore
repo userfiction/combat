@@ -1,0 +1,10 @@
+# ============================================================================
+# .gitignore — userfiction/combat (standalone repo)
+# Dependencies, caches and tool run logs never get pushed.
+# ============================================================================
+
+# Dependencies
+node_modules/
+
+# Turborepo local caches and per-task run logs
+.turbo/
