@@ -20,7 +20,7 @@
 #
 # Toolchain: Node 22 (Vite 8 engines: ^20.19 || >=22.12). Yarn 1 comes
 # preinstalled on the runners (this repo pins no packageManager). The repo has
-# no yarn.lock of its own yet, so the install is plain — no --frozen-lockfile —
+# no yarn.lock of its own yet, so the install is plain —
 # and setup-node caching is disabled (it requires a lockfile to hash).
 # ----------------------------------------------------------------------------
 name: Deploy combat demo
